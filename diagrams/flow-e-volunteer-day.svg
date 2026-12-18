@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1350 586" width="1350" height="586" font-family="Helvetica,Arial,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b4756"/></marker></defs><rect width="100%" height="100%" fill="#f7f8fa"/>
+<text x="14" y="30" font-size="20" font-weight="700" fill="#1f2933">Flow E: Volunteer, event day</text>
+<text x="14" y="48" font-size="11.5" fill="#5b6b7c">Happy path.</text>
+<rect x="10" y="114" width="1330" height="130" rx="8" fill="#fff" stroke="#d5dbe3"/><rect x="10" y="114" width="110" height="130" rx="8" fill="#e3e9f1"/>
+<text x="65" y="183.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34465c">Volunteer</text>
+<rect x="10" y="250" width="1330" height="150" rx="8" fill="#f0f3f7" stroke="#d5dbe3"/><rect x="10" y="250" width="110" height="150" rx="8" fill="#e3e9f1"/>
+<text x="65" y="321.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34465c">Team member /</text>
+<text x="65" y="336.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34465c">check-in</text>
+<rect x="10" y="406" width="1330" height="130" rx="8" fill="#fff" stroke="#d5dbe3"/><rect x="10" y="406" width="110" height="130" rx="8" fill="#e3e9f1"/>
+<text x="65" y="467.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34465c">Team and</text>
+<text x="65" y="482.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34465c">staff</text>
+<text x="14" y="88" font-size="10.5" font-weight="700" fill="#8b99aa">TIME →</text>
+<rect x="132" y="58" width="796" height="50" rx="6" fill="#dbe6f4" stroke="#b7cbe6"/>
+<text x="530.0" y="88" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4e89">Event day: before doors open</text>
+<rect x="932" y="58" width="396" height="50" rx="6" fill="#dbe6f4" stroke="#b7cbe6"/>
+<text x="1130.0" y="88" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4e89">Event day: during</text>
+<line x1="930" y1="58" x2="930" y2="536" stroke="#8b99aa" stroke-width="1.2" stroke-dasharray="6 5"/>
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="288.0,179.0 430.0,179.0 430.0,302.0"/>
+<text x="359.0" y="174.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">name</text>
+
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" stroke-dasharray="2 3" marker-end="url(#a)" points="488.0,325.0 572.0,325.0"/>
+<text x="530.0" y="320.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#f0f3f7" stroke-width="3" paint-order="stroke">on screen</text>
+
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="430.0,348.0 430.0,471.0 572.0,471.0"/>
+<text x="436.0" y="466.0" text-anchor="start" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">checked in</text>
+
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="688.0,325.0 830.0,325.0 830.0,202.0"/>
+<text x="759.0" y="308.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#f0f3f7" stroke-width="3" paint-order="stroke">role +</text>
+<text x="759.0" y="320.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#f0f3f7" stroke-width="3" paint-order="stroke">instructions</text>
+
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="888.0,179.0 972.0,179.0"/>
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="688.0,471.0 972.0,471.0"/>
+<text x="830.0" y="454.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">still</text>
+<text x="830.0" y="466.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">expected</text>
+
+<rect x="172.0" y="158.0" width="116" height="42" rx="21.0" fill="#285d9f"/><text x="230.0" y="176.0" text-anchor="middle" font-size="11" fill="#fff">Arrives for</text><text x="230.0" y="190.0" text-anchor="middle" font-size="11" fill="#fff">their shift</text>
+<rect x="372.0" y="302.0" width="116" height="46" rx="8" fill="#fff" stroke="#285d9f" stroke-width="1.5"/><text x="430.0" y="322.0" text-anchor="middle" font-size="11" fill="#1f2933">Scans or looks</text><text x="430.0" y="336.0" text-anchor="middle" font-size="11" fill="#1f2933">up the volunteer</text>
+<rect x="572.0" y="302.0" width="116" height="46" rx="8" fill="#fff" stroke="#5b6b7c" stroke-width="1.5" stroke-dasharray="3 3"/><text x="630.0" y="322.0" text-anchor="middle" font-size="11" fill="#1f2933">Role and</text><text x="630.0" y="336.0" text-anchor="middle" font-size="11" fill="#1f2933">instructions</text>
+<rect x="572.0" y="442.0" width="116" height="58" rx="8" fill="#fff" stroke="#5b6b7c" stroke-width="1.5" stroke-dasharray="3 3"/><text x="630.0" y="461.0" text-anchor="middle" font-size="11" fill="#1f2933">Dashboard:</text><text x="630.0" y="475.0" text-anchor="middle" font-size="11" fill="#1f2933">volunteers checked</text><text x="630.0" y="489.0" text-anchor="middle" font-size="11" fill="#1f2933">in vs still expected</text>
+<rect x="772.0" y="156.0" width="116" height="46" rx="8" fill="#fff" stroke="#285d9f" stroke-width="1.5"/><text x="830.0" y="176.0" text-anchor="middle" font-size="11" fill="#1f2933">Goes to find</text><text x="830.0" y="190.0" text-anchor="middle" font-size="11" fill="#1f2933">&lt;person&gt;</text>
+<rect x="972.0" y="159.0" width="116" height="40" rx="20.0" fill="#3b4756"/><text x="1030.0" y="183.0" text-anchor="middle" font-size="11" fill="#fff">Works the shift</text>
+<rect x="972.0" y="448.0" width="116" height="46" rx="8" fill="#fff" stroke="#285d9f" stroke-width="1.5"/><text x="1030.0" y="468.0" text-anchor="middle" font-size="11" fill="#1f2933">Follows up on</text><text x="1030.0" y="482.0" text-anchor="middle" font-size="11" fill="#1f2933">no-shows, fills gaps</text>
+<rect x="14" y="553" width="26" height="15" rx="3" fill="#fdf6d8" stroke="#d6b73a" stroke-width="1.5"/><text x="46" y="565" font-size="11.5" fill="#34465c">= email</text>
+<rect x="110" y="553" width="26" height="15" rx="3" fill="#fff" stroke="#5b6b7c" stroke-width="1.5" stroke-dasharray="3 3"/><text x="142" y="565" font-size="11.5" fill="#34465c">= what the person sees on screen</text>
+<line x1="360" y1="561" x2="392" y2="561" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)"/><text x="400" y="565" font-size="11.5" fill="#34465c">= step flow; <tspan font-style="italic" font-weight="700" fill="#1d4e89">arrow label</tspan> = what is passed between people</text>
+</svg>

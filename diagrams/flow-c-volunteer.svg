@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2620 490" width="2620" height="490" font-family="Helvetica,Arial,sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3b4756"/></marker></defs><rect width="100%" height="100%" fill="#f7f8fa"/>
+<text x="14" y="30" font-size="20" font-weight="700" fill="#1f2933">Flow C: Volunteer signs up</text>
+<text x="14" y="48" font-size="11.5" fill="#5b6b7c">Own page /volunteer. Adults only; each person registers themselves. Can cancel and sign up again for another time.</text>
+<rect x="10" y="114" width="2600" height="190" rx="8" fill="#fff" stroke="#d5dbe3"/><rect x="10" y="114" width="110" height="190" rx="8" fill="#e3e9f1"/>
+<text x="65" y="205.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34465c">Volunteer</text>
+<text x="65" y="220.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34465c">(adult)</text>
+<rect x="10" y="310" width="2600" height="130" rx="8" fill="#f0f3f7" stroke="#d5dbe3"/><rect x="10" y="310" width="110" height="130" rx="8" fill="#e3e9f1"/>
+<text x="65" y="379.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#34465c">Volunteer team</text>
+<text x="14" y="88" font-size="10.5" font-weight="700" fill="#8b99aa">TIME →</text>
+<rect x="132" y="58" width="1326" height="50" rx="6" fill="#dbe6f4" stroke="#b7cbe6"/>
+<text x="795.0" y="88" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4e89">Sign-up and instant confirmation</text>
+<rect x="1462" y="58" width="566" height="50" rx="6" fill="#dbe6f4" stroke="#b7cbe6"/>
+<text x="1745.0" y="79" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4e89">1-2 weeks before</text>
+<text x="1745.0" y="96" text-anchor="middle" font-size="10.5" font-style="italic" fill="#4a6a93">timing TBD with the team</text>
+<rect x="2032" y="58" width="566" height="50" rx="6" fill="#dbe6f4" stroke="#b7cbe6"/>
+<text x="2315.0" y="79" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4e89">2-3 days after that</text>
+<text x="2315.0" y="96" text-anchor="middle" font-size="10.5" font-style="italic" fill="#4a6a93">timing TBD with the team</text>
+<line x1="1460" y1="58" x2="1460" y2="440" stroke="#8b99aa" stroke-width="1.2" stroke-dasharray="6 5"/>
+<line x1="2030" y1="58" x2="2030" y2="440" stroke="#8b99aa" stroke-width="1.2" stroke-dasharray="6 5"/>
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="283.0,209.0 357.0,209.0"/>
+<text x="320.0" y="204.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">email / phone</text>
+
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="473.0,209.0 547.0,209.0"/>
+<text x="510.0" y="192.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">6-digit</text>
+<text x="510.0" y="204.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">code</text>
+
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="663.0,209.0 737.0,209.0"/>
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="853.0,209.0 927.0,209.0"/>
+<text x="890.0" y="204.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">time(s)</text>
+
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="1043.0,209.0 1117.0,209.0"/>
+<text x="1080.0" y="204.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">role(s)</text>
+
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="1233.0,209.0 1307.0,209.0"/>
+<text x="1270.0" y="204.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">sign-up</text>
+
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="1555.0,346.0 1555.0,232.0"/>
+<text x="1561.0" y="292.0" text-anchor="start" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">reminder</text>
+
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="1613.0,209.0 1670.0,209.0"/>
+<text x="1641.5" y="204.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">reply</text>
+
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="1820.0,209.0 1848.5,209.0 1848.5,164.0 1877.0,164.0"/>
+<text x="1852.5" y="159.0" text-anchor="start" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">Yes</text>
+
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="1820.0,209.0 1848.5,209.0 1848.5,254.0 1877.0,254.0"/>
+<text x="1852.5" y="249.0" text-anchor="start" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">No</text>
+
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="1993.0,164.0 2125.0,164.0 2125.0,346.0"/>
+<text x="2059.0" y="159.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#fff" stroke-width="3" paint-order="stroke">confirmed list</text>
+
+<polyline fill="none" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)" points="2183.0,375.0 2315.0,375.0 2315.0,238.0"/>
+<text x="2249.0" y="358.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#f0f3f7" stroke-width="3" paint-order="stroke">role + what</text>
+<text x="2249.0" y="370.0" text-anchor="middle" font-size="10.5" font-style="italic" font-weight="700" fill="#1d4e89" stroke="#f0f3f7" stroke-width="3" paint-order="stroke">to expect</text>
+
+<rect x="167.0" y="181.0" width="116" height="56" rx="28.0" fill="#285d9f"/><text x="225.0" y="199.0" text-anchor="middle" font-size="11" fill="#fff">Open /volunteer,</text><text x="225.0" y="213.0" text-anchor="middle" font-size="11" fill="#fff">enter email</text><text x="225.0" y="227.0" text-anchor="middle" font-size="11" fill="#fff">or phone</text>
+<rect x="357.0" y="186.0" width="116" height="46" rx="8" fill="#fdf6d8" stroke="#d6b73a" stroke-width="1.5"/><text x="415.0" y="206.0" text-anchor="middle" font-size="11" fill="#1f2933">Email or text:</text><text x="415.0" y="220.0" text-anchor="middle" font-size="11" fill="#1f2933">6-digit code</text>
+<rect x="547.0" y="186.0" width="116" height="46" rx="8" fill="#fff" stroke="#285d9f" stroke-width="1.5"/><text x="605.0" y="213.0" text-anchor="middle" font-size="11" fill="#1f2933">Enter the code</text>
+<rect x="737.0" y="186.0" width="116" height="46" rx="8" fill="#fff" stroke="#285d9f" stroke-width="1.5"/><text x="795.0" y="206.0" text-anchor="middle" font-size="11" fill="#1f2933">1. What time(s)</text><text x="795.0" y="220.0" text-anchor="middle" font-size="11" fill="#1f2933">can you make it?</text>
+<rect x="927.0" y="180.0" width="116" height="58" rx="8" fill="#fff" stroke="#285d9f" stroke-width="1.5"/><text x="985.0" y="199.0" text-anchor="middle" font-size="11" fill="#1f2933">2. Preferred</text><text x="985.0" y="213.0" text-anchor="middle" font-size="11" fill="#1f2933">role(s), one</text><text x="985.0" y="227.0" text-anchor="middle" font-size="11" fill="#1f2933">or more</text>
+<rect x="1117.0" y="186.0" width="116" height="46" rx="8" fill="#fff" stroke="#285d9f" stroke-width="1.5"/><text x="1175.0" y="206.0" text-anchor="middle" font-size="11" fill="#1f2933">3. Contact info,</text><text x="1175.0" y="220.0" text-anchor="middle" font-size="11" fill="#1f2933">submit</text>
+<rect x="1307.0" y="173.0" width="116" height="72" rx="8" fill="#fff" stroke="#5b6b7c" stroke-width="1.5" stroke-dasharray="3 3"/><text x="1365.0" y="192.0" text-anchor="middle" font-size="11" fill="#1f2933">You are confirmed</text><text x="1365.0" y="206.0" text-anchor="middle" font-size="11" fill="#1f2933">for this time and</text><text x="1365.0" y="220.0" text-anchor="middle" font-size="11" fill="#1f2933">place. Position TBD:</text><text x="1365.0" y="234.0" text-anchor="middle" font-size="11" fill="#1f2933">watch your email</text>
+<rect x="630.0" y="352.0" width="330" height="46" rx="6" fill="none" stroke="#b9c3cf" stroke-width="1"/><text x="795.0" y="372.0" text-anchor="middle" font-size="10.5" font-style="italic" fill="#5b6b7c">Each time and role has a cap. A shift auto-closes when full</text><text x="795.0" y="386.0" text-anchor="middle" font-size="10.5" font-style="italic" fill="#5b6b7c">(no volunteer waitlist, slightly overbooked). Staff edit caps.</text>
+<rect x="1497.0" y="346.0" width="116" height="58" rx="8" fill="#fff" stroke="#285d9f" stroke-width="1.5"/><text x="1555.0" y="365.0" text-anchor="middle" font-size="11" fill="#1f2933">Team sends</text><text x="1555.0" y="379.0" text-anchor="middle" font-size="11" fill="#1f2933">reminder: can you</text><text x="1555.0" y="393.0" text-anchor="middle" font-size="11" fill="#1f2933">still make it?</text>
+<rect x="1497.0" y="186.0" width="116" height="46" rx="8" fill="#fdf6d8" stroke="#d6b73a" stroke-width="1.5"/><text x="1555.0" y="206.0" text-anchor="middle" font-size="11" fill="#1f2933">Email: reminder,</text><text x="1555.0" y="220.0" text-anchor="middle" font-size="11" fill="#1f2933">still coming?</text>
+<polygon points="1745.0,165.0 1820.0,209.0 1745.0,253.0 1670.0,209.0" fill="#fff4dc" stroke="#d6a63a" stroke-width="1.5"/><text x="1745.0" y="206.0" text-anchor="middle" font-size="11" fill="#1f2933">Still</text><text x="1745.0" y="220.0" text-anchor="middle" font-size="11" fill="#1f2933">coming?</text>
+<rect x="1877.0" y="141.0" width="116" height="46" rx="8" fill="#fff" stroke="#285d9f" stroke-width="1.5"/><text x="1935.0" y="168.0" text-anchor="middle" font-size="11" fill="#1f2933">Stays confirmed</text>
+<rect x="1877.0" y="225.0" width="116" height="58" rx="8" fill="#fff" stroke="#285d9f" stroke-width="1.5"/><text x="1935.0" y="244.0" text-anchor="middle" font-size="11" fill="#1f2933">Cancels; can sign</text><text x="1935.0" y="258.0" text-anchor="middle" font-size="11" fill="#1f2933">up again for</text><text x="1935.0" y="272.0" text-anchor="middle" font-size="11" fill="#1f2933">another time</text>
+<rect x="2067.0" y="346.0" width="116" height="58" rx="8" fill="#fff" stroke="#285d9f" stroke-width="1.5"/><text x="2125.0" y="365.0" text-anchor="middle" font-size="11" fill="#1f2933">Team reviews the</text><text x="2125.0" y="379.0" text-anchor="middle" font-size="11" fill="#1f2933">list, assigns</text><text x="2125.0" y="393.0" text-anchor="middle" font-size="11" fill="#1f2933">positions</text>
+<rect x="2257.0" y="180.0" width="116" height="58" rx="8" fill="#fdf6d8" stroke="#d6b73a" stroke-width="1.5"/><text x="2315.0" y="199.0" text-anchor="middle" font-size="11" fill="#1f2933">Email: your role,</text><text x="2315.0" y="213.0" text-anchor="middle" font-size="11" fill="#1f2933">what to expect</text><text x="2315.0" y="227.0" text-anchor="middle" font-size="11" fill="#1f2933">and wear</text>
+<rect x="2430.0" y="339.0" width="150" height="72" rx="6" fill="none" stroke="#b9c3cf" stroke-width="1"/><text x="2505.0" y="358.0" text-anchor="middle" font-size="10.5" font-style="italic" fill="#5b6b7c">Check-in volunteers get</text><text x="2505.0" y="372.0" text-anchor="middle" font-size="10.5" font-style="italic" fill="#5b6b7c">detailed instructions</text><text x="2505.0" y="386.0" text-anchor="middle" font-size="10.5" font-style="italic" fill="#5b6b7c">earlier; others mostly</text><text x="2505.0" y="400.0" text-anchor="middle" font-size="10.5" font-style="italic" fill="#5b6b7c">on the day</text>
+<rect x="14" y="457" width="26" height="15" rx="3" fill="#fdf6d8" stroke="#d6b73a" stroke-width="1.5"/><text x="46" y="469" font-size="11.5" fill="#34465c">= email</text>
+<rect x="110" y="457" width="26" height="15" rx="3" fill="#fff" stroke="#5b6b7c" stroke-width="1.5" stroke-dasharray="3 3"/><text x="142" y="469" font-size="11.5" fill="#34465c">= what the person sees on screen</text>
+<line x1="360" y1="465" x2="392" y2="465" stroke="#3b4756" stroke-width="1.5" marker-end="url(#a)"/><text x="400" y="469" font-size="11.5" fill="#34465c">= step flow; <tspan font-style="italic" font-weight="700" fill="#1d4e89">arrow label</tspan> = what is passed between people</text>
+</svg>
