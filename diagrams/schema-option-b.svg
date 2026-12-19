@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 940" width="1320" height="940" font-family="Helvetica,Arial,sans-serif" font-size="13">
+<rect width="100%" height="100%" fill="#f7f8fa"/>
+<defs><filter id="s" x="-5%" y="-5%" width="110%" height="115%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-opacity=".12"/></filter></defs>
+<text x="40" y="38" font-size="22" font-weight="700" fill="#1f2933">Option B: shared registration header + detail tables (recommended)</text>
+<text x="40" y="58" font-size="12.5" fill="#6b7785">One registration row per person per event; booking and volunteer_signup are its two detail types.</text>
+<polyline points="360,178.0 322.0,178.0 322.0,154.0 302,154.0" fill="none" stroke="#3b4756" stroke-width="1.5"/>
+<path d="M360,178.0 L347,172.0 M360,178.0 L347,184.0" stroke="#3b4756" stroke-width="1.5" fill="none"/><circle cx="360" cy="178.0" r="3.5" fill="#3b4756"/>
+<line x1="311" y1="148.0" x2="311" y2="160.0" stroke="#3b4756" stroke-width="1.5"/><line x1="316" y1="148.0" x2="316" y2="160.0" stroke="#3b4756" stroke-width="1.5"/><circle cx="302" cy="154.0" r="3.5" fill="#3b4756"/>
+<polyline points="360,202.0 331.0,202.0 331.0,424.0 302,424.0" fill="none" stroke="#3b4756" stroke-width="1.5"/>
+<path d="M360,202.0 L347,196.0 M360,202.0 L347,208.0" stroke="#3b4756" stroke-width="1.5" fill="none"/><circle cx="360" cy="202.0" r="3.5" fill="#3b4756"/>
+<line x1="311" y1="418.0" x2="311" y2="430.0" stroke="#3b4756" stroke-width="1.5"/><line x1="316" y1="418.0" x2="316" y2="430.0" stroke="#3b4756" stroke-width="1.5"/><circle cx="302" cy="424.0" r="3.5" fill="#3b4756"/>
+<polyline points="360,414.0 342,414.0 342,154.0 360,154.0" fill="none" stroke="#3b4756" stroke-width="1.5"/>
+<path d="M360,414.0 L347,408.0 M360,414.0 L347,420.0" stroke="#3b4756" stroke-width="1.5" fill="none"/><circle cx="360" cy="414.0" r="3.5" fill="#3b4756"/>
+<line x1="351" y1="148.0" x2="351" y2="160.0" stroke="#3b4756" stroke-width="1.5"/><line x1="346" y1="148.0" x2="346" y2="160.0" stroke="#3b4756" stroke-width="1.5"/><circle cx="360" cy="154.0" r="3.5" fill="#3b4756"/>
+<polyline points="1000,416.0 635,416.0 635,154.0 622,154.0" fill="none" stroke="#3b4756" stroke-width="1.5"/>
+<path d="M1000,416.0 L987,410.0 M1000,416.0 L987,422.0" stroke="#3b4756" stroke-width="1.5" fill="none"/><circle cx="1000" cy="416.0" r="3.5" fill="#3b4756"/>
+<line x1="631" y1="148.0" x2="631" y2="160.0" stroke="#3b4756" stroke-width="1.5"/><line x1="636" y1="148.0" x2="636" y2="160.0" stroke="#3b4756" stroke-width="1.5"/><circle cx="622" cy="154.0" r="3.5" fill="#3b4756"/>
+<polyline points="360,568.0 334,568.0 334,414.0 360,414.0" fill="none" stroke="#3b4756" stroke-width="1.5"/>
+<path d="M360,568.0 L347,562.0 M360,568.0 L347,574.0" stroke="#3b4756" stroke-width="1.5" fill="none"/><circle cx="360" cy="568.0" r="3.5" fill="#3b4756"/>
+<line x1="351" y1="408.0" x2="351" y2="420.0" stroke="#3b4756" stroke-width="1.5"/><line x1="346" y1="408.0" x2="346" y2="420.0" stroke="#3b4756" stroke-width="1.5"/><circle cx="360" cy="414.0" r="3.5" fill="#3b4756"/>
+<polyline points="622,592.0 642.0,592.0 642.0,154.0 680,154.0" fill="none" stroke="#3b4756" stroke-width="1.5"/>
+<path d="M622,592.0 L635,586.0 M622,592.0 L635,598.0" stroke="#3b4756" stroke-width="1.5" fill="none"/><circle cx="622" cy="592.0" r="3.5" fill="#3b4756"/>
+<line x1="671" y1="148.0" x2="671" y2="160.0" stroke="#3b4756" stroke-width="1.5"/><line x1="666" y1="148.0" x2="666" y2="160.0" stroke="#3b4756" stroke-width="1.5"/><circle cx="680" cy="154.0" r="3.5" fill="#3b4756"/>
+<polyline points="1000,588.0 982,588.0 982,416.0 1000,416.0" fill="none" stroke="#3b4756" stroke-width="1.5"/>
+<path d="M1000,588.0 L987,582.0 M1000,588.0 L987,594.0" stroke="#3b4756" stroke-width="1.5" fill="none"/><circle cx="1000" cy="588.0" r="3.5" fill="#3b4756"/>
+<line x1="991" y1="410.0" x2="991" y2="422.0" stroke="#3b4756" stroke-width="1.5"/><line x1="986" y1="410.0" x2="986" y2="422.0" stroke="#3b4756" stroke-width="1.5"/><circle cx="1000" cy="416.0" r="3.5" fill="#3b4756"/>
+<polyline points="1000,612.0 962.0,612.0 962.0,484.0 942,484.0" fill="none" stroke="#3b4756" stroke-width="1.5"/>
+<path d="M1000,612.0 L987,606.0 M1000,612.0 L987,618.0" stroke="#3b4756" stroke-width="1.5" fill="none"/><circle cx="1000" cy="612.0" r="3.5" fill="#3b4756"/>
+<line x1="951" y1="478.0" x2="951" y2="490.0" stroke="#3b4756" stroke-width="1.5"/><line x1="956" y1="478.0" x2="956" y2="490.0" stroke="#3b4756" stroke-width="1.5"/><circle cx="942" cy="484.0" r="3.5" fill="#3b4756"/>
+<polyline points="1000,758.0 974,758.0 974,416.0 1000,416.0" fill="none" stroke="#3b4756" stroke-width="1.5"/>
+<path d="M1000,758.0 L987,752.0 M1000,758.0 L987,764.0" stroke="#3b4756" stroke-width="1.5" fill="none"/><circle cx="1000" cy="758.0" r="3.5" fill="#3b4756"/>
+<line x1="991" y1="410.0" x2="991" y2="422.0" stroke="#3b4756" stroke-width="1.5"/><line x1="986" y1="410.0" x2="986" y2="422.0" stroke="#3b4756" stroke-width="1.5"/><circle cx="1000" cy="416.0" r="3.5" fill="#3b4756"/>
+<polyline points="1000,782.0 971.0,782.0 971.0,484.0 942,484.0" fill="none" stroke="#3b4756" stroke-width="1.5"/>
+<path d="M1000,782.0 L987,776.0 M1000,782.0 L987,788.0" stroke="#3b4756" stroke-width="1.5" fill="none"/><circle cx="1000" cy="782.0" r="3.5" fill="#3b4756"/>
+<line x1="951" y1="478.0" x2="951" y2="490.0" stroke="#3b4756" stroke-width="1.5"/><line x1="956" y1="478.0" x2="956" y2="490.0" stroke="#3b4756" stroke-width="1.5"/><circle cx="942" cy="484.0" r="3.5" fill="#3b4756"/>
+<g filter="url(#s)"><rect x="40" y="110" width="262" height="184" rx="8" fill="#fff"/><path d="M40,142 V118 a8,8 0 0 1 8,-8 H294 a8,8 0 0 1 8,8 V142 Z" fill="#285d9f"/></g>
+<text x="171.0" y="131" text-anchor="middle" fill="#fff" font-weight="600" font-size="14.5">user</text>
+<rect x="41" y="142" width="260" height="24" fill="#fff8e6"/>
+<rect x="49" y="146" width="26" height="16" rx="4" fill="#fdf3d7"/><text x="62.0" y="158" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b7791f">PK</text>
+<text x="82" y="158" font-size="12.5" font-weight="700" fill="#1f2933">id</text>
+<text x="82" y="182" font-size="12.5" font-weight="400" fill="#1f2933">first_name</text>
+<text x="82" y="206" font-size="12.5" font-weight="400" fill="#1f2933">last_name</text>
+<text x="82" y="230" font-size="12.5" font-weight="400" fill="#1f2933">email</text>
+<text x="294" y="230" text-anchor="end" font-size="10" fill="#8a94a1">unique</text>
+<text x="82" y="254" font-size="12.5" font-weight="400" fill="#1f2933">phone</text>
+<text x="82" y="278" font-size="12.5" font-weight="400" fill="#8a94a1">deleted_at</text>
+<text x="294" y="278" text-anchor="end" font-size="10" fill="#8a94a1">soft delete</text>
+<g filter="url(#s)"><rect x="40" y="380" width="262" height="160" rx="8" fill="#fff"/><path d="M40,412 V388 a8,8 0 0 1 8,-8 H294 a8,8 0 0 1 8,8 V412 Z" fill="#2f855a"/></g>
+<text x="171.0" y="401" text-anchor="middle" fill="#fff" font-weight="600" font-size="14.5">event</text>
+<rect x="41" y="412" width="260" height="24" fill="#fff8e6"/>
+<rect x="49" y="416" width="26" height="16" rx="4" fill="#fdf3d7"/><text x="62.0" y="428" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b7791f">PK</text>
+<text x="82" y="428" font-size="12.5" font-weight="700" fill="#1f2933">id</text>
+<text x="82" y="452" font-size="12.5" font-weight="400" fill="#1f2933">name</text>
+<text x="82" y="476" font-size="12.5" font-weight="400" fill="#1f2933">event_date</text>
+<text x="82" y="500" font-size="12.5" font-weight="400" fill="#1f2933">registration_closes_at</text>
+<text x="82" y="524" font-size="12.5" font-weight="400" fill="#8a94a1">deleted_at</text>
+<text x="294" y="524" text-anchor="end" font-size="10" fill="#8a94a1">soft delete</text>
+<g filter="url(#s)"><rect x="360" y="110" width="262" height="232" rx="8" fill="#fff" stroke="#6b4aa0" stroke-width="2.5"/><path d="M360,142 V118 a8,8 0 0 1 8,-8 H614 a8,8 0 0 1 8,8 V142 Z" fill="#6b4aa0"/></g>
+<text x="491.0" y="131" text-anchor="middle" fill="#fff" font-weight="600" font-size="14.5">registration</text>
+<rect x="361" y="142" width="260" height="24" fill="#fff8e6"/>
+<rect x="369" y="146" width="26" height="16" rx="4" fill="#fdf3d7"/><text x="382.0" y="158" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b7791f">PK</text>
+<text x="402" y="158" font-size="12.5" font-weight="700" fill="#1f2933">id</text>
+<rect x="361" y="166" width="260" height="24" fill="#eaf1fb"/>
+<rect x="369" y="170" width="26" height="16" rx="4" fill="#dde8f7"/><text x="382.0" y="182" text-anchor="middle" font-size="9.5" font-weight="700" fill="#285d9f">FK</text>
+<text x="402" y="182" font-size="12.5" font-weight="400" fill="#1f2933">user_id</text>
+<rect x="361" y="190" width="260" height="24" fill="#eaf1fb"/>
+<rect x="369" y="194" width="26" height="16" rx="4" fill="#dde8f7"/><text x="382.0" y="206" text-anchor="middle" font-size="9.5" font-weight="700" fill="#285d9f">FK</text>
+<text x="402" y="206" font-size="12.5" font-weight="400" fill="#1f2933">event_id</text>
+<text x="402" y="230" font-size="12.5" font-weight="400" fill="#1f2933">type</text>
+<text x="614" y="230" text-anchor="end" font-size="10" fill="#8a94a1">family | volunteer</text>
+<text x="402" y="254" font-size="12.5" font-weight="400" fill="#1f2933">status</text>
+<text x="402" y="278" font-size="12.5" font-weight="400" fill="#1f2933">confirmed_at</text>
+<text x="614" y="278" text-anchor="end" font-size="10" fill="#b83a2e">nullable</text>
+<text x="402" y="302" font-size="12.5" font-weight="400" fill="#1f2933">cancelled_at</text>
+<text x="614" y="302" text-anchor="end" font-size="10" fill="#b83a2e">nullable</text>
+<text x="402" y="326" font-size="12.5" font-weight="400" fill="#8a94a1">deleted_at</text>
+<text x="614" y="326" text-anchor="end" font-size="10" fill="#8a94a1">soft delete</text>
+<g filter="url(#s)"><rect x="360" y="370" width="262" height="112" rx="8" fill="#fff"/><path d="M360,402 V378 a8,8 0 0 1 8,-8 H614 a8,8 0 0 1 8,8 V402 Z" fill="#b83a2e"/></g>
+<text x="491.0" y="391" text-anchor="middle" fill="#fff" font-weight="600" font-size="14.5">booking</text>
+<rect x="361" y="402" width="260" height="24" fill="#eaf1fb"/>
+<rect x="369" y="406" width="40" height="16" rx="4" fill="#dde8f7"/><text x="389.0" y="418" text-anchor="middle" font-size="9.5" font-weight="700" fill="#285d9f">PK·FK</text>
+<text x="414" y="418" font-size="12.5" font-weight="400" fill="#1f2933">registration_id</text>
+<text x="402" y="442" font-size="12.5" font-weight="400" fill="#1f2933">type</text>
+<text x="614" y="442" text-anchor="end" font-size="10" fill="#8a94a1">= family (check)</text>
+<text x="402" y="466" font-size="12.5" font-weight="400" fill="#1f2933">qr_token</text>
+<text x="614" y="466" text-anchor="end" font-size="10" fill="#8a94a1">unique</text>
+<g filter="url(#s)"><rect x="360" y="500" width="262" height="256" rx="8" fill="#fff"/><path d="M360,532 V508 a8,8 0 0 1 8,-8 H614 a8,8 0 0 1 8,8 V532 Z" fill="#b83a2e"/></g>
+<text x="491.0" y="521" text-anchor="middle" fill="#fff" font-weight="600" font-size="14.5">ticket</text>
+<rect x="361" y="532" width="260" height="24" fill="#fff8e6"/>
+<rect x="369" y="536" width="26" height="16" rx="4" fill="#fdf3d7"/><text x="382.0" y="548" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b7791f">PK</text>
+<text x="402" y="548" font-size="12.5" font-weight="700" fill="#1f2933">id</text>
+<rect x="361" y="556" width="260" height="24" fill="#eaf1fb"/>
+<rect x="369" y="560" width="26" height="16" rx="4" fill="#dde8f7"/><text x="382.0" y="572" text-anchor="middle" font-size="9.5" font-weight="700" fill="#285d9f">FK</text>
+<text x="402" y="572" font-size="12.5" font-weight="400" fill="#1f2933">booking_id</text>
+<rect x="361" y="580" width="260" height="24" fill="#eaf1fb"/>
+<rect x="369" y="584" width="26" height="16" rx="4" fill="#dde8f7"/><text x="382.0" y="596" text-anchor="middle" font-size="9.5" font-weight="700" fill="#285d9f">FK</text>
+<text x="402" y="596" font-size="12.5" font-weight="400" fill="#1f2933">event_slot_id</text>
+<text x="402" y="620" font-size="12.5" font-weight="400" fill="#1f2933">first_name</text>
+<text x="402" y="644" font-size="12.5" font-weight="400" fill="#1f2933">age</text>
+<text x="402" y="668" font-size="12.5" font-weight="400" fill="#1f2933">status</text>
+<text x="402" y="692" font-size="12.5" font-weight="400" fill="#1f2933">checked_in_at</text>
+<text x="614" y="692" text-anchor="end" font-size="10" fill="#b83a2e">nullable</text>
+<rect x="361" y="700" width="260" height="24" fill="#eaf1fb"/>
+<rect x="369" y="704" width="26" height="16" rx="4" fill="#dde8f7"/><text x="382.0" y="716" text-anchor="middle" font-size="9.5" font-weight="700" fill="#285d9f">FK</text>
+<text x="402" y="716" font-size="12.5" font-weight="400" fill="#1f2933">checked_in_by</text>
+<text x="614" y="716" text-anchor="end" font-size="10" fill="#8a94a1">-&gt; user.id</text>
+<text x="402" y="740" font-size="12.5" font-weight="400" fill="#8a94a1">deleted_at</text>
+<text x="614" y="740" text-anchor="end" font-size="10" fill="#8a94a1">soft delete</text>
+<g filter="url(#s)"><rect x="680" y="110" width="262" height="256" rx="8" fill="#fff"/><path d="M680,142 V118 a8,8 0 0 1 8,-8 H934 a8,8 0 0 1 8,8 V142 Z" fill="#2f855a"/></g>
+<text x="811.0" y="131" text-anchor="middle" fill="#fff" font-weight="600" font-size="14.5">event_slot</text>
+<rect x="681" y="142" width="260" height="24" fill="#fff8e6"/>
+<rect x="689" y="146" width="26" height="16" rx="4" fill="#fdf3d7"/><text x="702.0" y="158" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b7791f">PK</text>
+<text x="722" y="158" font-size="12.5" font-weight="700" fill="#1f2933">id</text>
+<rect x="681" y="166" width="260" height="24" fill="#eaf1fb"/>
+<rect x="689" y="170" width="26" height="16" rx="4" fill="#dde8f7"/><text x="702.0" y="182" text-anchor="middle" font-size="9.5" font-weight="700" fill="#285d9f">FK</text>
+<text x="722" y="182" font-size="12.5" font-weight="400" fill="#1f2933">event_id</text>
+<text x="722" y="206" font-size="12.5" font-weight="400" fill="#1f2933">start_at</text>
+<text x="722" y="230" font-size="12.5" font-weight="400" fill="#1f2933">end_at</text>
+<text x="722" y="254" font-size="12.5" font-weight="400" fill="#1f2933">min_age</text>
+<text x="722" y="278" font-size="12.5" font-weight="400" fill="#1f2933">max_age</text>
+<text x="722" y="302" font-size="12.5" font-weight="400" fill="#1f2933">capacity</text>
+<text x="722" y="326" font-size="12.5" font-weight="400" fill="#1f2933">is_open</text>
+<text x="722" y="350" font-size="12.5" font-weight="400" fill="#8a94a1">deleted_at</text>
+<text x="934" y="350" text-anchor="end" font-size="10" fill="#8a94a1">soft delete</text>
+<g filter="url(#s)"><rect x="680" y="440" width="262" height="184" rx="8" fill="#fff"/><path d="M680,472 V448 a8,8 0 0 1 8,-8 H934 a8,8 0 0 1 8,8 V472 Z" fill="#2f855a"/></g>
+<text x="811.0" y="461" text-anchor="middle" fill="#fff" font-weight="600" font-size="14.5">volunteer_shift</text>
+<rect x="681" y="472" width="260" height="24" fill="#fff8e6"/>
+<rect x="689" y="476" width="26" height="16" rx="4" fill="#fdf3d7"/><text x="702.0" y="488" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b7791f">PK</text>
+<text x="722" y="488" font-size="12.5" font-weight="700" fill="#1f2933">id</text>
+<rect x="681" y="496" width="260" height="24" fill="#eaf1fb"/>
+<rect x="689" y="500" width="26" height="16" rx="4" fill="#dde8f7"/><text x="702.0" y="512" text-anchor="middle" font-size="9.5" font-weight="700" fill="#285d9f">FK</text>
+<text x="722" y="512" font-size="12.5" font-weight="400" fill="#1f2933">event_id</text>
+<text x="722" y="536" font-size="12.5" font-weight="400" fill="#1f2933">start_at</text>
+<text x="722" y="560" font-size="12.5" font-weight="400" fill="#1f2933">end_at</text>
+<text x="722" y="584" font-size="12.5" font-weight="400" fill="#1f2933">spots_needed</text>
+<text x="722" y="608" font-size="12.5" font-weight="400" fill="#8a94a1">deleted_at</text>
+<text x="934" y="608" text-anchor="end" font-size="10" fill="#8a94a1">soft delete</text>
+<g filter="url(#s)"><rect x="1000" y="372" width="262" height="112" rx="8" fill="#fff"/><path d="M1000,404 V380 a8,8 0 0 1 8,-8 H1254 a8,8 0 0 1 8,8 V404 Z" fill="#d9822b"/></g>
+<text x="1131.0" y="393" text-anchor="middle" fill="#fff" font-weight="600" font-size="14.5">volunteer_signup</text>
+<rect x="1001" y="404" width="260" height="24" fill="#eaf1fb"/>
+<rect x="1009" y="408" width="40" height="16" rx="4" fill="#dde8f7"/><text x="1029.0" y="420" text-anchor="middle" font-size="9.5" font-weight="700" fill="#285d9f">PK·FK</text>
+<text x="1054" y="420" font-size="12.5" font-weight="400" fill="#1f2933">registration_id</text>
+<text x="1042" y="444" font-size="12.5" font-weight="400" fill="#1f2933">type</text>
+<text x="1254" y="444" text-anchor="end" font-size="10" fill="#8a94a1">= volunteer (check)</text>
+<text x="1042" y="468" font-size="12.5" font-weight="400" fill="#1f2933">preferred_roles</text>
+<g filter="url(#s)"><rect x="1000" y="520" width="262" height="136" rx="8" fill="#fff"/><path d="M1000,552 V528 a8,8 0 0 1 8,-8 H1254 a8,8 0 0 1 8,8 V552 Z" fill="#d9822b"/></g>
+<text x="1131.0" y="541" text-anchor="middle" fill="#fff" font-weight="600" font-size="14.5">volunteer_signup_slot</text>
+<rect x="1001" y="552" width="260" height="24" fill="#fff8e6"/>
+<rect x="1009" y="556" width="26" height="16" rx="4" fill="#fdf3d7"/><text x="1022.0" y="568" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b7791f">PK</text>
+<text x="1042" y="568" font-size="12.5" font-weight="700" fill="#1f2933">id</text>
+<rect x="1001" y="576" width="260" height="24" fill="#eaf1fb"/>
+<rect x="1009" y="580" width="26" height="16" rx="4" fill="#dde8f7"/><text x="1022.0" y="592" text-anchor="middle" font-size="9.5" font-weight="700" fill="#285d9f">FK</text>
+<text x="1042" y="592" font-size="12.5" font-weight="400" fill="#1f2933">registration_id</text>
+<rect x="1001" y="600" width="260" height="24" fill="#eaf1fb"/>
+<rect x="1009" y="604" width="26" height="16" rx="4" fill="#dde8f7"/><text x="1022.0" y="616" text-anchor="middle" font-size="9.5" font-weight="700" fill="#285d9f">FK</text>
+<text x="1042" y="616" font-size="12.5" font-weight="400" fill="#1f2933">volunteer_shift_id</text>
+<text x="1042" y="640" font-size="12.5" font-weight="400" fill="#8a94a1">deleted_at</text>
+<text x="1254" y="640" text-anchor="end" font-size="10" fill="#8a94a1">soft delete</text>
+<g filter="url(#s)"><rect x="1000" y="690" width="262" height="208" rx="8" fill="#fff"/><path d="M1000,722 V698 a8,8 0 0 1 8,-8 H1254 a8,8 0 0 1 8,8 V722 Z" fill="#d9822b"/></g>
+<text x="1131.0" y="711" text-anchor="middle" fill="#fff" font-weight="600" font-size="14.5">volunteer_assignment</text>
+<rect x="1001" y="722" width="260" height="24" fill="#fff8e6"/>
+<rect x="1009" y="726" width="26" height="16" rx="4" fill="#fdf3d7"/><text x="1022.0" y="738" text-anchor="middle" font-size="9.5" font-weight="700" fill="#b7791f">PK</text>
+<text x="1042" y="738" font-size="12.5" font-weight="700" fill="#1f2933">id</text>
+<rect x="1001" y="746" width="260" height="24" fill="#eaf1fb"/>
+<rect x="1009" y="750" width="26" height="16" rx="4" fill="#dde8f7"/><text x="1022.0" y="762" text-anchor="middle" font-size="9.5" font-weight="700" fill="#285d9f">FK</text>
+<text x="1042" y="762" font-size="12.5" font-weight="400" fill="#1f2933">registration_id</text>
+<rect x="1001" y="770" width="260" height="24" fill="#eaf1fb"/>
+<rect x="1009" y="774" width="26" height="16" rx="4" fill="#dde8f7"/><text x="1022.0" y="786" text-anchor="middle" font-size="9.5" font-weight="700" fill="#285d9f">FK</text>
+<text x="1042" y="786" font-size="12.5" font-weight="400" fill="#1f2933">volunteer_shift_id</text>
+<text x="1042" y="810" font-size="12.5" font-weight="400" fill="#1f2933">position</text>
+<text x="1042" y="834" font-size="12.5" font-weight="400" fill="#1f2933">checked_in_at</text>
+<text x="1254" y="834" text-anchor="end" font-size="10" fill="#b83a2e">nullable</text>
+<rect x="1001" y="842" width="260" height="24" fill="#eaf1fb"/>
+<rect x="1009" y="846" width="26" height="16" rx="4" fill="#dde8f7"/><text x="1022.0" y="858" text-anchor="middle" font-size="9.5" font-weight="700" fill="#285d9f">FK</text>
+<text x="1042" y="858" font-size="12.5" font-weight="400" fill="#1f2933">checked_in_by</text>
+<text x="1254" y="858" text-anchor="end" font-size="10" fill="#8a94a1">-&gt; user.id</text>
+<text x="1042" y="882" font-size="12.5" font-weight="400" fill="#8a94a1">deleted_at</text>
+<text x="1254" y="882" text-anchor="end" font-size="10" fill="#8a94a1">soft delete</text>
+<rect x="40" y="560" width="262" height="128" rx="8" fill="#fff8e6" stroke="#d9a441" stroke-dasharray="5 4"/><text x="52" y="580" font-size="12.5" font-weight="700" fill="#8a5a00">How you tell them apart</text>
+<text x="52" y="600" font-size="11.5" fill="#3b4756">registration.type says family or</text>
+<text x="52" y="616" font-size="11.5" fill="#3b4756">volunteer. A composite key</text>
+<text x="52" y="632" font-size="11.5" fill="#3b4756">(registration_id, type) stops a</text>
+<text x="52" y="648" font-size="11.5" fill="#3b4756">volunteer row hanging off a</text>
+<text x="52" y="664" font-size="11.5" fill="#3b4756">family registration.</text>
+</svg>
