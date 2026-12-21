@@ -1,0 +1,103 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Magic-link flow mockups</title><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Helvetica,Arial,sans-serif;color:#1f2933;background:#f4f6f8;line-height:1.5}
+.nav{background:#1f2933;display:flex;gap:18px;align-items:center;padding:0 24px}.nav b{color:#fff;font-size:14px;padding:14px 0}.nav a{color:#cfd8e3;text-decoration:none;font-size:13px}.nav a.on{color:#fff;font-weight:700}
+.wrap{max-width:1300px;margin:0 auto;padding:0 24px 80px}h1{font-size:30px;margin:30px 0 6px}.lead{color:#5b6b7c;font-size:15px;margin:0 0 16px;max-width:900px}
+.tog{display:inline-flex;background:#e3e7ec;border-radius:12px;padding:4px;margin:6px 0 10px}.tog button{border:0;background:transparent;font-size:14px;font-weight:700;color:#5b6b7c;padding:9px 18px;border-radius:9px;cursor:pointer}.tog button.on{background:#285d9f;color:#fff}
+.banner{background:#e4edf9;border:1px solid #b9cde8;border-radius:10px;padding:10px 14px;font-size:13.5px;margin:0 0 6px}
+section{margin-top:30px}h2{margin:0 0 2px;font-size:20px}.d{color:#5b6b7c;font-size:13.5px;margin:0 0 12px}
+.strip{display:flex;gap:18px;overflow-x:auto;padding:4px 2px 14px;align-items:flex-start}.step{flex:none}.step.ph{width:236px}.step.em{width:330px}.step img{display:block;width:100%;cursor:zoom-in;filter:drop-shadow(0 4px 14px rgba(0,0,0,.15))}
+.cap{margin-top:8px;font-size:12.5px;color:#34465c}.cap b{display:block;font-size:13px}.n{display:inline-block;width:18px;height:18px;border-radius:50%;background:#285d9f;color:#fff;font-size:11px;text-align:center;line-height:18px;margin-right:6px}
+.tag{display:inline-block;font-size:10.5px;font-weight:700;border-radius:8px;padding:1px 7px;margin-bottom:4px}.t-em{background:#fdf1d6;color:#a8741a}.t-ph{background:#e4edf9;color:#285d9f}.t-new{background:#e0f1e8;color:#2f7d5b}
+.arr{flex:none;align-self:center;color:#8a94a1;font-size:24px;margin-top:-30px}
+.card{background:#fff;border:1px solid #d5dbe3;border-radius:12px;padding:16px 20px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:14px}.card h3{margin:0 0 8px;font-size:15px}.card ul{margin:0;padding-left:18px;font-size:13.5px}.card li{margin-bottom:6px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d5dbe3;border-radius:12px;overflow:hidden;font-size:13.5px;margin-top:14px}th{background:#285d9f;color:#fff;text-align:left;padding:10px 12px}td{padding:10px 12px;border-top:1px solid #e3e7ec;vertical-align:top}
+#lb{position:fixed;inset:0;background:rgba(20,26,33,.82);display:none;align-items:center;justify-content:center;z-index:10}#lb.on{display:flex}#lb img{max-height:92vh;max-width:92vw;object-fit:contain;background:#fff;border-radius:14px}
+.hide{display:none}</style></head><body>
+<div class="nav"><b>Easter Egg Plan</b><a href="index.html">&larr; Plan</a><a href="wireframes.html">Mobile wireframes</a><a class="on" href="magic-link.html">Magic-link flow</a></div>
+<div class="wrap">
+<h1>Magic-link flow: email buttons instead of a portal</h1>
+<p class="lead">Idea from the Dec 16 meeting: move most of the dashboard into the email. The parent or volunteer verifies their email or phone once at registration. After that, every email carries buttons that open the right screen already signed in, so nobody types a code again. This page is a proposal to compare next to the current portal flow. Click any screen to enlarge.</p>
+<div class="tog" id="tog"><button data-v="ml" class="on">Magic links (email buttons)</button><button data-v="pt">Portal with login (current)</button></div>
+<div class="banner" id="bn"></div>
+
+<div id="ml">
+<section><h2>1. Family: register, then manage from the email</h2><p class="d">The only code entry is at registration. The confirmation email holds the QR, a wallet button and the manage/cancel buttons.</p>
+<div class="strip">
+<div class="step ph"><span class="tag t-ph">SCREEN · once</span><img src="wireframes/svg/a2-code.svg" alt=""><div class="cap"><b><span class="n">1</span>Verify once</b>The one-time code at registration. Never asked again for this booking.</div></div><div class="arr">→</div>
+<div class="step em"><span class="tag t-em">EMAIL</span><img src="magic-link/m1-email-confirmation.svg" alt=""><div class="cap"><b><span class="n">2</span>Confirmation email</b>QR for the whole family, wallet button, and direct buttons to manage or cancel.</div></div><div class="arr">→</div>
+<div class="step ph"><span class="tag t-ph">SCREEN · from button</span><img src="wireframes/svg/p6-bookings.svg" alt=""><div class="cap"><b><span class="n">3</span>My bookings</b>“Manage my booking” lands here, already signed in. QR, waitlist status and cancel.</div></div><div class="arr">→</div>
+<div class="step ph"><span class="tag t-ph">SCREEN · from button</span><img src="wireframes/svg/p8-cancel.svg" alt=""><div class="cap"><b><span class="n">4</span>Cancel and rebook</b>“Cancel a booking” skips straight here. Cancel one child or all, then offer to rebook.</div></div>
+</div></section>
+
+<section><h2>2. Family: waitlist offer</h2><p class="d">The email has the claim button. One tap confirms on the site.</p>
+<div class="strip">
+<div class="step em"><span class="tag t-em">EMAIL</span><img src="magic-link/m2-email-waitlist-offer.svg" alt=""><div class="cap"><b><span class="n">1</span>Offer email</b>24 hours to claim. Claim or decline directly from the email.</div></div><div class="arr">→</div>
+<div class="step ph"><span class="tag t-ph">SCREEN · from button</span><img src="wireframes/svg/p9-offer.svg" alt=""><div class="cap"><b><span class="n">2</span>Claim an offer</b>Confirm on the website. Partial offers show the number of spots.</div></div>
+</div></section>
+
+<section><h2>3. Volunteer: sign up, confirm, reminder</h2><p class="d">Sign-up is verified once. Later emails carry one-tap answers.</p>
+<div class="strip">
+<div class="step ph"><span class="tag t-ph">SCREEN · once</span><img src="wireframes/svg/v1-shifts.svg" alt=""><div class="cap"><b><span class="n">1</span>Sign-up form</b>Times, roles, contact info. Verified once with a code.</div></div><div class="arr">→</div>
+<div class="step em"><span class="tag t-em">EMAIL</span><img src="magic-link/m3-email-volunteer-confirmed.svg" alt=""><div class="cap"><b><span class="n">2</span>Confirmed</b>Time and place now, position later. One button to change or cancel.</div></div><div class="arr">→</div>
+<div class="step ph"><span class="tag t-ph">SCREEN · from button</span><img src="wireframes/svg/v2-mine.svg" alt=""><div class="cap"><b><span class="n">3</span>My sign-up</b>Cancel or change time without logging in.</div></div>
+</div>
+<div class="strip" style="margin-top:6px">
+<div class="step em"><span class="tag t-em">EMAIL · 1–2 weeks out</span><img src="magic-link/m4-email-volunteer-reminder.svg" alt=""><div class="cap"><b><span class="n">4</span>“Can you still make it?”</b>Sent before positions are assigned. Timing to be agreed with the team.</div></div><div class="arr">→</div>
+<div class="step ph"><span class="tag t-new">NEW SCREEN · yes</span><img src="magic-link/m7-volunteer-still-confirmed.svg" alt=""><div class="cap"><b><span class="n">5a</span>Still confirmed</b>One tap on “Yes”.</div></div><div class="step ph"><span class="tag t-new">NEW SCREEN · no</span><img src="magic-link/m8-volunteer-cancelled.svg" alt=""><div class="cap"><b><span class="n">5b</span>Shift cancelled</b>One tap on “I cannot make it”, then offer another time.</div></div>
+</div></section>
+
+<section><h2>4. Volunteer: role assigned</h2><p class="d">After the team assigns a position. Check-in volunteers also get the scanner link.</p>
+<div class="strip">
+<div class="step em"><span class="tag t-em">EMAIL</span><img src="magic-link/m5-email-volunteer-assigned.svg" alt=""><div class="cap"><b><span class="n">1</span>Role email</b>Role, what to expect and wear, who to find.</div></div><div class="arr">→</div>
+<div class="step ph"><span class="tag t-ph">SCREEN · from button</span><img src="wireframes/svg/v3-volunteer-assigned.svg" alt=""><div class="cap"><b><span class="n">2</span>Position assigned</b>The same screen as the portal flow.</div></div>
+</div></section>
+
+<section><h2>5. Expired or reused links</h2><p class="d">A link that no longer works needs a way back.</p>
+<div class="strip"><div class="step ph"><span class="tag t-new">NEW SCREEN</span><img src="magic-link/m6-link-expired.svg" alt=""><div class="cap"><b>Link expired</b>Sends a fresh link to the same email. No code needed.</div></div></div></section>
+
+<section><h2>6. Still needs a real sign-in</h2><p class="d">People who can change other people’s data, or use the scanner, keep a login. The meeting agreed the check-in volunteer screen still has to exist.</p>
+<div class="strip">
+<div class="step ph"><span class="tag t-ph">SCREEN</span><img src="wireframes/svg/a5-team-signin.svg" alt=""><div class="cap"><b>Team and staff sign-in</b>Own link, one-time code.</div></div>
+<div class="step ph"><span class="tag t-ph">SCREEN</span><img src="wireframes/svg/c1-scan.svg" alt=""><div class="cap"><b>Check-in scanner</b>Opened from the assigned-role email, with its own protection.</div></div>
+</div></section>
+</div>
+
+<div id="pt" class="hide">
+<section><h2>Parent: sign in, manage in the portal</h2><p class="d">Every visit starts at the sign-in page and asks for a code.</p>
+<div class="strip">
+<div class="step ph"><span class="tag t-ph">SCREEN</span><img src="wireframes/svg/a1-signin.svg" alt=""><div class="cap"><b><span class="n">1</span>Sign in</b>Email or phone.</div></div><div class="arr">→</div>
+<div class="step ph"><span class="tag t-ph">SCREEN</span><img src="wireframes/svg/a2-code.svg" alt=""><div class="cap"><b><span class="n">2</span>Enter the code</b>Every visit.</div></div><div class="arr">→</div>
+<div class="step ph"><span class="tag t-ph">SCREEN</span><img src="wireframes/svg/p6-bookings.svg" alt=""><div class="cap"><b><span class="n">3</span>My bookings</b></div></div><div class="arr">→</div>
+<div class="step ph"><span class="tag t-ph">SCREEN</span><img src="wireframes/svg/p8-cancel.svg" alt=""><div class="cap"><b><span class="n">4</span>Cancel and rebook</b></div></div>
+</div></section>
+<section><h2>Volunteer: sign in, manage in the portal</h2>
+<div class="strip">
+<div class="step ph"><span class="tag t-ph">SCREEN</span><img src="wireframes/svg/a4-volunteer-signin.svg" alt=""><div class="cap"><b><span class="n">1</span>Sign in</b></div></div><div class="arr">→</div>
+<div class="step ph"><span class="tag t-ph">SCREEN</span><img src="wireframes/svg/a2-code.svg" alt=""><div class="cap"><b><span class="n">2</span>Enter the code</b></div></div><div class="arr">→</div>
+<div class="step ph"><span class="tag t-ph">SCREEN</span><img src="wireframes/svg/v2-mine.svg" alt=""><div class="cap"><b><span class="n">3</span>My sign-up</b></div></div><div class="arr">→</div>
+<div class="step ph"><span class="tag t-ph">SCREEN</span><img src="wireframes/svg/v3-volunteer-assigned.svg" alt=""><div class="cap"><b><span class="n">4</span>Position assigned</b></div></div>
+</div></section>
+</div>
+
+<section><h2>Portal versus magic links</h2>
+<table><tr><th></th><th>Portal with login</th><th>Magic links</th></tr>
+<tr><td><b>Codes entered</b></td><td>Every visit</td><td>Once at registration</td></tr>
+<tr><td><b>SMS cost</b></td><td>A text per sign-in if phone is used</td><td>Lower: fewer codes sent</td></tr>
+<tr><td><b>Parent experience</b></td><td>Needs to remember the site and sign in</td><td>Starts from the email they already have</td></tr>
+<tr><td><b>Screens to build</b></td><td>Sign-in screens for each role</td><td>Fewer sign-in screens, plus email templates and link handling</td></tr>
+<tr><td><b>Email content</b></td><td>Mostly notifications</td><td>Holds the actions, so templates matter more</td></tr>
+<tr><td><b>Where it can break</b></td><td>Lost codes, lockouts, slow sign-in on the day</td><td>Forwarded or lost emails, expired links, old emails showing out-of-date info</td></tr></table>
+<div class="grid">
+<div class="card"><h3>Things to research</h3><ul><li>How long a link should last, and whether one link covers one booking or the whole account.</li><li>What happens if an email is forwarded (someone else could cancel).</li><li>Emails are static: show only a QR and buttons, or also details that can go out of date.</li><li>Do we need an email client that renders the QR and buttons properly (Gmail, Apple Mail)?</li><li>Wallet pass support.</li></ul></div>
+<div class="card"><h3>Decisions for the team</h3><ul><li>Do parents prefer going back to their email, or visiting the site?</li><li>Do we offer both (portal link in the email footer)?</li><li>Which actions are safe with one tap (confirm) versus a re-check (cancel)?</li></ul></div>
+<div class="card"><h3>Unchanged by this idea</h3><ul><li>Check-in volunteers, team and staff still need a real sign-in and screens.</li><li>The registration flow itself (kids first, timed review) is the same.</li><li>Rules for waitlist, caps and cancel are the same.</li></ul></div></div></section>
+</div>
+<div id="lb"><img id="lbi"></div>
+<script>
+const T={ml:'Showing the magic-link version: one code at registration, then email buttons open each screen.',pt:'Showing the current portal version: every visit starts at sign-in and asks for a code.'};
+const bn=document.getElementById('bn');function set(v){document.getElementById('ml').classList.toggle('hide',v!='ml');document.getElementById('pt').classList.toggle('hide',v!='pt');document.querySelectorAll('#tog button').forEach(b=>b.classList.toggle('on',b.dataset.v==v));bn.textContent=T[v];history.replaceState(null,'','#'+v)}
+document.querySelectorAll('#tog button').forEach(b=>b.onclick=()=>set(b.dataset.v));set(location.hash=='#pt'?'pt':'ml');
+document.querySelectorAll('.step img').forEach(i=>i.onclick=()=>{document.getElementById('lbi').src=i.src;document.getElementById('lb').classList.add('on')});
+document.getElementById('lb').onclick=()=>document.getElementById('lb').classList.remove('on');
+document.addEventListener('keydown',e=>{if(e.key=='Escape')document.getElementById('lb').classList.remove('on')});
+</script></body></html>
