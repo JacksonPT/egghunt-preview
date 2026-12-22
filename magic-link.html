@@ -16,7 +16,7 @@ table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d5db
 <div class="nav"><b>Easter Egg Plan</b><a href="index.html">&larr; Plan</a><a href="wireframes.html">Mobile wireframes</a><a class="on" href="magic-link.html">Magic-link flow</a></div>
 <div class="wrap">
 <h1>Magic-link flow: email buttons instead of a portal</h1>
-<p class="lead">Idea from the Dec 16 meeting: move most of the dashboard into the email. The parent or volunteer verifies their email or phone once at registration. After that, every email carries buttons that open the right screen already signed in, so nobody types a code again. This page is a proposal to compare next to the current portal flow. Click any screen to enlarge.</p>
+<p class="lead">Idea from the Dec 16 meeting: move most of the dashboard into the email. The parent or volunteer verifies their email or phone once at registration. After that, every email carries buttons that open the right screen already signed in, so nobody types a code again. This page is a proposal to compare next to the current portal flow. Click any screen to enlarge. The risks section at the bottom lists what can go wrong, and the screens below already include the fixes: every email button opens a page, and cancelling or declining needs a confirm press.</p>
 <div class="tog" id="tog"><button data-v="ml" class="on">Magic links (email buttons)</button><button data-v="pt">Portal with login (current)</button></div>
 <div class="banner" id="bn"></div>
 
@@ -43,7 +43,7 @@ table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d5db
 </div>
 <div class="strip" style="margin-top:6px">
 <div class="step em"><span class="tag t-em">EMAIL · 1–2 weeks out</span><img src="magic-link/m4-email-volunteer-reminder.svg" alt=""><div class="cap"><b><span class="n">4</span>“Can you still make it?”</b>Sent before positions are assigned. Timing to be agreed with the team.</div></div><div class="arr">→</div>
-<div class="step ph"><span class="tag t-new">NEW SCREEN · yes</span><img src="magic-link/m7-volunteer-still-confirmed.svg" alt=""><div class="cap"><b><span class="n">5a</span>Still confirmed</b>One tap on “Yes”.</div></div><div class="step ph"><span class="tag t-new">NEW SCREEN · no</span><img src="magic-link/m8-volunteer-cancelled.svg" alt=""><div class="cap"><b><span class="n">5b</span>Shift cancelled</b>One tap on “I cannot make it”, then offer another time.</div></div>
+<div class="step ph"><span class="tag t-new">NEW SCREEN · yes</span><img src="magic-link/m7-volunteer-still-confirmed.svg" alt=""><div class="cap"><b><span class="n">5a</span>Still confirmed</b>“Yes” opens this page. Safe to confirm without a second step.</div></div><div class="step ph"><span class="tag t-new">NEW SCREEN · no</span><img src="magic-link/m8-volunteer-cancelled.svg" alt=""><div class="cap"><b><span class="n">5b</span>Confirm, then cancelled</b>“I cannot make it” opens a confirm page first (right), then the cancelled screen.</div></div><div class="step ph"><span class="tag t-new">NEW SCREEN · confirm</span><img src="magic-link/m9-confirm-cancel.svg" alt=""><div class="cap"><b><span class="n">5c</span>Confirm before cancelling</b>Stops a mail scanner or a forwarded email from cancelling by accident.</div></div>
 </div></section>
 
 <section><h2>4. Volunteer: role assigned</h2><p class="d">After the team assigns a position. Check-in volunteers also get the scanner link.</p>
@@ -79,6 +79,22 @@ table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #d5db
 </div></section>
 </div>
 
+<section id="risks"><h2>Risks and how we would handle them</h2><p class="d">What can go wrong with email-link sign-in, given our setup (Cloudflare Worker, D1, email provider still to be chosen). Assumptions are marked.</p>
+<table><tr><th>Risk</th><th>What can happen</th><th>Plan</th></tr>
+<tr><td><b>Serious</b> · Mail scanners click links</td><td>Security tools and Apple Mail privacy prefetch links. A one-tap “cancel” or “decline” could fire before the person opens the email, and single-use links get used up.</td><td>A link only opens a page. Changes happen on a button press (POST) after a confirm step.</td></tr>
+<tr><td><b>Serious</b> · Forwarded emails</td><td>Parents already forward QR codes. Whoever gets the email could cancel the booking.</td><td>Scope each link to one booking. Show the QR apart from the manage buttons. Confirm before cancel. Optional fresh code for risky actions.</td></tr>
+<tr><td><b>Serious</b> · Stale emails</td><td>After a partial cancel or rebook, the old email still lists the old kids and QR. A cancelled QR does not work at the door.</td><td>Emails carry a summary and a link. The link always shows the live booking and QR, and the email says details may change.</td></tr>
+<tr><td><b>Serious</b> · Missed email = locked out</td><td>The church domain has no SPF/DKIM set up yet. Everyone registers at the same time, so spam filtering and rate limits are likely.</td><td>Public “email me my link again” page (rate-limited, same answer for any address). QR also shown right after registering. Wallet pass. Test deliverability before launch.</td></tr>
+<tr><td><b>Serious</b> · Scanner and staff access</td><td>A shared check-in link would expose children’s names. Tablets are shared and check-in opens before the event for testing.</td><td>Check-in volunteers, team and staff keep real sign-in. If volunteers get a link: short-lived, tied to the device, revocable by staff.</td></tr>
+<tr><td>Medium · Email changes</td><td>Staff can edit any user’s email. Old links would still work for the old inbox.</td><td>Revoke all links when the email changes or a registration is deleted.</td></tr>
+<tr><td>Medium · Shared family email</td><td>One email per account. A spouse could cancel the other’s volunteer shift.</td><td>Scope links to one registration, not the whole account.</td></tr>
+<tr><td>Medium · Parent who also volunteers</td><td>Two registrations under one email. A link could open the wrong one.</td><td>Each link names its registration and type.</td></tr>
+<tr><td>Medium · In-app browser</td><td>Gmail and Apple Mail open links in their own browser, so a cookie set there is lost.</td><td>Each link works on its own, without needing a cookie.</td></tr>
+<tr><td>Medium · Link lifetime</td><td>Short links make “expired” common. Long links are riskier. An old email must still work on the day.</td><td>Long-lived for view and cancel, short-lived for sensitive steps, with a reissue path. Lifetimes still to decide.</td></tr>
+<tr><td>Medium · Rules on the server</td><td>A link from before registration closed must not cancel after close. An offer link must stop after 24 hours. Two devices could claim the last spot.</td><td>The server enforces every rule on each request. Claims are atomic and safe to repeat.</td></tr>
+<tr><td>Medium · Day-of QR</td><td>Email apps block images, dark mode can invert a QR, and signal can be poor.</td><td>Show the QR on the web page and in a wallet pass, not only in the email.</td></tr>
+<tr><td>Smaller</td><td>Provider click tracking and the link shortener can rewrite links. Tokens must be long, hashed and kept out of logs. Audit entries need an actor type for link actions. Emails with child names stay in inboxes after the 30-day deletion. The resend page can be used to spam an inbox. Apple Wallet needs signing, Android needs a second build.</td><td>Turn off tracking for these emails. Rate-limit resend per address and IP. Keep child details in emails to a minimum. Plan both wallet types or start with Apple only.</td></tr></table>
+<div class="card" style="margin-top:14px"><h3>Recommendation</h3><ul><li>Use a hybrid: the QR, a summary and buttons in the email, where each button opens a live page and every change needs a confirm press.</li><li>Keep a fallback “email me a link” page.</li><li>Keep check-in, team and staff on real sign-in.</li></ul></div></section>
 <section><h2>Portal versus magic links</h2>
 <table><tr><th></th><th>Portal with login</th><th>Magic links</th></tr>
 <tr><td><b>Codes entered</b></td><td>Every visit</td><td>Once at registration</td></tr>
